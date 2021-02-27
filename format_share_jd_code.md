@@ -17,6 +17,8 @@ xxx
 # format_share_jd_code
 ```
 
+3. 添加变量 `export REPLACE_SHARE_CODES="true"`(定义是否需要开启自动替换配置) true自动替换， false不替换
+
 2. diy配置更新(推荐)
     把 脚本 配置进去。。。看 diy.sh 说明 配置好
     可直接使用懒人配置 `https://raw.githubusercontent.com/qq34347476/js_script/master/diy.sh`
