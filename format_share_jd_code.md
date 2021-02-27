@@ -5,7 +5,7 @@
 2.25 新增 支持 node 环境 同步本地 互助码 到 配置文件
 
 ## 使用说明
-1.非常重要！
+1. 非常重要！
 你需要 在 node 版本中 打开 网页控制台 -首页 - 在线编辑工具中 找到 填写互助码部分
 在互助码最前面和最后面 各 添加一行 # format_share_jd_code
 例：
@@ -17,12 +17,14 @@ xxx
 # format_share_jd_code
 ```
 
-diy配置更新(推荐)
-  把 脚本 配置进去。。。看 diy.sh 说明 配置好
-  可直接使用懒人配置 `https://raw.githubusercontent.com/qq34347476/js_script/master/diy.sh`
-手动更新：
-  docker exec -it jd /bin/bash
-  cd script
-  wget https://gitee.com/qq34347476/quantumult-x/raw/master/format_share_jd_code.js
-  cd ..
-  bash jd format_share_jd_code.js now
+2. diy配置更新(推荐)
+    把 脚本 配置进去。。。看 diy.sh 说明 配置好
+    可直接使用懒人配置 `https://raw.githubusercontent.com/qq34347476/js_script/master/diy.sh`
+   手动更新：
+```
+    docker exec -it jd /bin/bash
+    cd script
+    wget https://gitee.com/qq34347476/quantumult-x/raw/master/format_share_jd_code.js
+    cd ..
+    bash jd format_share_jd_code.js now
+```
