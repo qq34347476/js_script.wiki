@@ -38,3 +38,9 @@ xxx
 ```sh
  https://gitee.com/qq34347476/quantumult-x/raw/master/sample/config.sh.sample
 ``` 
+
+### 补充说明
+
+MyPet1 并不是 Cookie1的 互助码，不要提问说My开头的跟Cookie对不上, 这只是一个 互助码变量，并不是所有账号  每个活动 东哥 都让你玩！
+ForOtherPet1 才是对应 Cookie1的  需要去做互助的互助码！
+不要提问，My系列的为什么跟 ForOther 系列的变量对不上, 因为每个账号就算 活动太火爆了， 一样是可以给别人互助的， 所以采用枚举所有 脚本下 能找的到的 互助码的形式去互助!
