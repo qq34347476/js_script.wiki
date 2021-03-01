@@ -19,7 +19,7 @@ xxx
 # format_share_jd_code
 ```
 
-3. 添加变量 `export REPLACE_SHARE_CODES="true"`(定义是否需要开启自动替换配置) true自动替换， false不替换
+3. 添加变量 `export FSJD_NOTIFY_CONTROL="true"`(定义是否需要 开启通知) true关闭，false 开启(默认)
 
 2. diy配置更新(推荐)
     把 脚本 配置进去。。。看 diy.sh 说明 配置好
